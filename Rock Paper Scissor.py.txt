@@ -1,0 +1,37 @@
+print("\t\t\t\tWelcome to Rock paper Scissor game......")
+print("1)Rock\n2)Paper\n3)Scissor\n")
+import random
+a=0
+b=0
+n=int(input("Enter score do you want to end"))
+while(n!=0):
+    comp=random.randint(1,3)
+    you=int(input("Enter a num :"))
+    if you>0 and you<4:
+        if you==1 and comp==2:
+        #print("computer won")
+            print(comp)
+            a+=1
+        elif you==1 and comp==3:
+       # print("computer won")
+            print(comp)
+            a+=1
+        elif you==2 and comp==3:
+        #print("computer won")
+            print(comp)
+            a+=1
+        elif you==comp:
+            print("Match is tie")
+            n+=1
+        else:
+        #print("You won")
+            print(comp)
+            b+=1
+        if n==a:
+            print("Computer win")
+        elif n==b:
+            print("You Won it")
+        n-=1
+    
+else:
+    print("Enter a valid option...")
